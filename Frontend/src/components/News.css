@@ -1,0 +1,19 @@
+.card-title {
+  font-weight: bold;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border: none;
+}
+/* news.css */
+.navbar-brand {
+  font-size: 28px;       /* increase size */
+  font-weight: bold;     /* make it bold */
+  color: #2c3e50 !important; /* custom dark color */
+}
