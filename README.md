@@ -1,13 +1,14 @@
 # newsHUB
 
-A simple two-part project (Backend + Frontend) for browsing news and basic user sign-in / registration.
+A simple News-App project (Backend + Frontend) for browsing news and basic user sign-in / registration.
 
-This repository contains two folders:
+This project contains two folders:
 
 - `Backend/` — an Express + Mongoose API that serves signup / signin routes and stores sample news in MongoDB.
 - `Frontend/` — a React create-react-app front-end that consumes the backend API and provides navigation, signup/signin forms, and a news UI.
 
----
+---<img width="1884" height="914" alt="home-page" src="https://github.com/user-attachments/assets/871f9c56-cffd-4dd0-8e62-ca295480d67f" />
+home page 
 
 ## Project structure (top-level)
 
@@ -26,7 +27,6 @@ This repository contains two folders:
 
 ## How authentication works (current implementation)
 
-Important: THIS README documents the current, simple client-side authentication flow implemented in this repository. It intentionally does not modify source code.
 
 - App-level state (in `Frontend/src/App.js`) controls whether the user is considered authenticated:
   - `isAuthenticated` (boolean) lives inside `App` state.
