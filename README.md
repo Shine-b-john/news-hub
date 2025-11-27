@@ -103,5 +103,3 @@ Open the app at: http://localhost:3000
 - Add more UI tests / e2e tests to ensure navbar/login/logout flows continue to work.
 
 ---
-
-If you'd like, I can prepare a follow-up README expansion (e.g., development notes, how to add JWTs, common issues) or add e2e tests for the auth UI.
