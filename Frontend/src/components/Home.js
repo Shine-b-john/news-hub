@@ -7,10 +7,10 @@ const Home = () => {
       <section className="bg-light text-dark p-5 rounded-3 mb-5 shadow-lg">
         <div className="d-flex align-items-center justify-content-center gap-3 flex-wrap">
           <h1 className="fw-bold display-4 mb-0 text-center">
-            Welcome to <span className="text-warning">GlobalPoint</span>
+            Welcome to <span className="text-warning">NewsHUB</span>
           </h1>
           <img
-            src="https://st2.depositphotos.com/6789684/12262/v/450/depositphotos_122620866-stock-illustration-illustration-of-flat-icon.jpg"
+            src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/a2/2f/6a/a22f6a8a-b242-e44f-5502-7149c05e75b6/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/1200x630wa.jpg"
             alt="GlobalPoint Logo"
             width="70"
             height="70"
@@ -18,7 +18,7 @@ const Home = () => {
           />
         </div>
         <p className="lead mt-3 text-center">
-          Your one-stop portal for the latest news across the globe.
+          Staright from the source.
         </p>
       </section>
 
@@ -28,9 +28,8 @@ const Home = () => {
           <div className="card-body p-4">
             <h2 className="card-title fw-bold text-secondary mb-3">Summary</h2>
             <p className="card-text fs-5 text-muted">
-              Your destination for fast, reliable, and unbiased news. Stay updated
-              with the latest headlines, breaking stories, and important updates
-              from around the world — all in one place.
+              delivers real-time, reliable, and personalized news updates from trusted sources across the globe. Built with a clean and modern interface, it allows users to quickly browse top headlines, explore news categories, and view detailed stories with smooth navigation.
+Users can follow trending topics, search for articles, and stay informed with continuously refreshed content. Optimized for speed and readability, the app ensures a seamless news-reading experience on any device
             </p>
           </div>
         </div>
@@ -42,10 +41,8 @@ const Home = () => {
           <div className="card-body p-4">
             <h2 className="card-title fw-bold text-secondary mb-3">About Us</h2>
             <p className="card-text fs-6 text-muted mb-2">
-              GlobalPoint is a modern online news platform focused on delivering
-              accurate, timely, and unbiased information from around the world.
-              Our mission is to make news simple, clear, and accessible to
-              everyone.
+              Our News App is built to keep you informed with the latest headlines and breaking updates from across the world. Covering categories like Technology, Sports, Politics, Business, Entertainment, and Health, the app organizes news in a clean and user-friendly layout.
+With smooth navigation, real-time updates, and visually rich cards, this app ensures that users stay updated anytime, anywhere. Whether you're scanning top stories or diving deep into full articles, the experience remains fast, reliable, and distraction-free.
             </p>
             <p className="card-text fs-6 text-muted mb-2">
               We gather trusted reports and present them in a clean and
@@ -67,13 +64,14 @@ const Home = () => {
           <div className="card-body p-4">
             <h2 className="card-title fw-bold text-secondary mb-3">Contact Us</h2>
             <p className="card-text fs-6">
-              📧 <strong>Email:</strong> support@globalpoint.com
+              📧 <strong>Email:</strong> connect@newshub.com
             </p>
             <address className="card-text fs-6 mb-0">
               <strong>Address:</strong> <br />
-              The Sentry <br />
-              1629 K Street, NW, Suite 300 <br />
-              Washington, DC 20006
+               Sunset Boulevard<br />
+              18501 
+Los Angeles, CA 90069
+United States
             </address>
           </div>
         </div>

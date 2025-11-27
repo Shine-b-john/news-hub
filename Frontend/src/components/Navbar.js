@@ -32,7 +32,7 @@ const Navbar = ({ isAuthenticated, onLogout }) => {
           <nav className="navbar navbar-expand-lg bg-body-tertiary">
             <div className="container-fluid">
               <a className="navbar-brand" href="/">
-                GlobalPoint News
+                NewsHUB
               </a>
               <button
                 className="navbar-toggler"
@@ -62,29 +62,40 @@ const Navbar = ({ isAuthenticated, onLogout }) => {
                       Latest News
                     </a>
                   </li>
-                  <li className="nav-item">
-                    <a className="nav-link" href="/signin">
-                      Signin
-                    </a>
-                  </li>
-                  <li className="nav-item">
-                    <a className="nav-link" href="/signup">
-                      Register
-                    </a>
-                  </li>
-                  {isAuthenticated && (
-                    <li className="nav-item">
-                      <button
-                        className="btn btn-outline-danger btn-sm"
-                        onClick={() => {
-                          onLogout();
-                          navigate("/");
-                        }}
-                      >
-                        Logout
-                      </button>
-                    </li>
+                  {/* Only show Signin/Register when NOT authenticated */}
+                  {!isAuthenticated ? (
+                    <>
+                      <li className="nav-item">
+                        <a className="nav-link" href="/signin">
+                          Signin
+                        </a>
+                      </li>
+                      <li className="nav-item">
+                        <a className="nav-link" href="/signup">
+                          Register
+                        </a>
+                      </li>
+                    </>
+                  ) : (
+                    // Show Profile + Logout when authenticated (UI-only change)
+                    <>
+                      <li className="nav-item">
+                        <a className="nav-link" href="/profile">Profile</a>
+                      </li>
+                      <li className="nav-item">
+                        <button
+                          className="btn btn-outline-danger btn-sm"
+                          onClick={() => {
+                            onLogout();
+                            navigate("/");
+                          }}
+                        >
+                          Logout
+                        </button>
+                      </li>
+                    </>
                   )}
+                  {/* (removed duplicate logout - already shown together with Profile above) */}
                 </ul>
               </div>
             </div>
@@ -178,8 +189,20 @@ const Navbar = ({ isAuthenticated, onLogout }) => {
             &#8592; {/* Left arrow unicode */}
           </button>
           <a className="navbar-brand" href="/">
-            GlobalPoint News
+           NewsHUB
           </a>
+          <div className="d-flex ms-auto gap-2 align-items-center">
+            <a className="nav-link" href="/profile">Profile</a>
+            <button
+              className="btn btn-outline-danger btn-sm"
+              onClick={() => {
+                onLogout();
+                navigate("/");
+              }}
+            >
+              Logout
+            </button>
+          </div>
         </div>
       </nav>
     );
@@ -191,7 +214,7 @@ const Navbar = ({ isAuthenticated, onLogout }) => {
       <nav className="navbar navbar-expand-lg bg-body-tertiary">
         <div className="container-fluid">
           <a className="navbar-brand" href="/">
-            GlobalPoint News
+            NewsHUB
           </a>
           <button
             className="navbar-toggler"
@@ -216,16 +239,39 @@ const Navbar = ({ isAuthenticated, onLogout }) => {
                   News
                 </a>
               </li>
-              <li className="nav-item">
-                <a className="nav-link" href="/signin">
-                  Signin
-                </a>
-              </li>
-              <li className="nav-item">
-                <a className="nav-link" href="/signup">
-                  Register
-                </a>
-              </li>
+              {/* Only show Signin/Register when NOT authenticated */}
+              {!isAuthenticated ? (
+                <>
+                  <li className="nav-item">
+                    <a className="nav-link" href="/signin">
+                      Signin
+                    </a>
+                  </li>
+                  <li className="nav-item">
+                    <a className="nav-link" href="/signup">
+                      Register
+                    </a>
+                  </li>
+                </>
+              ) : (
+                // Show Profile + Logout when authenticated (UI-only change)
+                <>
+                  <li className="nav-item me-2">
+                    <a className="nav-link" href="/profile">Profile</a>
+                  </li>
+                  <li className="nav-item">
+                    <button
+                      className="btn btn-outline-danger btn-sm"
+                      onClick={() => {
+                        onLogout();
+                        navigate("/");
+                      }}
+                    >
+                      Logout
+                    </button>
+                  </li>
+                </>
+              )}
             </ul>
           </div>
         </div>

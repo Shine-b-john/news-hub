@@ -9,7 +9,7 @@ const LatestNews = () => {
 
   useEffect(() => {
     axios
-      .get("https://newsapi.org/v2/top-headlines?country=us&apiKey=31449b30b6f84dbfa3a9b6fc172e1262")
+      .get("free-news-api-key-should-be-here")
       .then((res) => {
         if (Array.isArray(res.data)) {
           setArticles(res.data);
